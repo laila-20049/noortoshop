@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noortomark - Collection Luxe Masculine | Montres, Parfums & Lunettes</title>
+    <meta name="description" content="Découvrez NoortoShop, la collection exclusive de packs masculins de luxe. Montres prestigieuses, parfums raffinés et lunettes de soleil élégantes. Livraison gratuite.">
+    <meta name="author" content="NoortoShop">
+    <meta name="keywords" content="montres de luxe, parfums masculins, lunettes de soleil, accessoires homme, luxe, élégance, Noortomark">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand"><h1>Noortoshop</h1></div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Accueil</a>
+                <a href="#products" class="nav-link">Produits</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-cart">
+                <button class="cart-btn" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Collection Exclusive Noortoshop</h1>
+            <p class="hero-subtitle">L'élégance masculine redéfinie avec nos packs premium de montres, parfums et lunettes de soleil</p>
+            <button class="hero-btn" onclick="scrollToProducts()">Acheter maintenant <i class="fas fa-arrow-right"></i></button>
+        </div>
+        <div class="hero-image">
+            <img src="src/assets/hero-banner.jpg" alt="Collection Noortomark" loading="lazy">
+        </div>
+    </section>
+    
+
+    <!-- Products Section -->
+    <main id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Nos Packs Exclusifs</h2>
+            <div class="products-grid">
+                
+                <!-- Produit 1 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product1.jpg" alt="Pack Élégance Noire" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Élégance Noire</h3>
+                            <p class="product-description">Montre en acier inoxydable, parfum boisé et lunettes de soleil aviateur.</p>
+                            <div class="product-price">199DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Élégance Noire','Montre en acier inoxydable, parfum boisé et lunettes de soleil aviateur.',199,'src/assets/product1.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Produit 2 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product2.jpg" alt="Pack Sophistication Argentée" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Sophistication Argentée</h3>
+                            <p class="product-description">Montre en argent, parfum frais et lunettes de soleil rondes.</p>
+                            <div class="product-price">199DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Sophistication Argentée','Montre en argent, parfum frais et lunettes de soleil rondes.',199,'src/assets/product2.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Produit 3 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product3.jpg" alt="Pack Luxe Doré" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Luxe Doré</h3>
+                            <p class="product-description">Montre dorée, parfum oriental et lunettes de soleil carrées.</p>
+                            <div class="product-price">199DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Luxe Doré','Montre dorée, parfum oriental et lunettes de soleil carrées.',199,'src/assets/product3.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Produit 4 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product4.jpg" alt="Pack Classique Bleu" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Classique Bleu</h3>
+                            <p class="product-description">Montre bleue, parfum aquatique et lunettes de soleil sportives.</p>
+                            <div class="product-price">249DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Classique Bleu','Montre bleue, parfum aquatique et lunettes de soleil sportives.',249,'src/assets/product4.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Produit 5 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product5.jpg" alt="Pack Urbain Gris" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Urbain Gris</h3>
+                            <p class="product-description">Montre grise, parfum citrique et lunettes de soleil rectangulaires.</p>
+                            <div class="product-price">249DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Urbain Gris','Montre grise, parfum citrique et lunettes de soleil rectangulaires.',249,'src/assets/product5.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Produit 6 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product6.jpg" alt="Pack Vintage Marron" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Vintage Marron</h3>
+                            <p class="product-description">Montre en cuir marron, parfum épicé et lunettes de soleil rétro.</p>
+                            <div class="product-price">249DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Vintage Marron','Montre en cuir marron, parfum épicé et lunettes de soleil rétro.',249,'src/assets/product6.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Produit 7 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product7.jpg" alt="Pack Moderne Noir et Rouge" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Moderne Noir et Rouge</h3>
+                            <p class="product-description">Montre noire, parfum épicé et lunettes de soleil sportives rouges.</p>
+                            <div class="product-price">300DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Moderne Noir et Rouge','Montre noire, parfum épicé et lunettes de soleil sportives rouges.',300,'src/assets/product7.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Produit 8 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product8.jpg" alt="Pack Élégance Blanche et Or" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Élégance Blanche et Or</h3>
+                            <p class="product-description">Montre blanche, parfum floral et lunettes de soleil dorées.</p>
+                            <div class="product-price">300DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Élégance Blanche et Or','Montre blanche, parfum floral et lunettes de soleil dorées.',300,'src/assets/product8.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Produit 9 -->
+                <section>
+                    <div class="product-card">
+                        <img src="src/assets/product9.jpg" alt="Pack Aventure Vert et Noir" class="product-image" loading="lazy">
+                        <div class="product-info">
+                            <h3 class="product-title">Pack Aventure Vert et Noir</h3>
+                            <p class="product-description">Montre noire, parfum boisé et lunettes de soleil vertes.</p>
+                            <div class="product-price">300DH</div>
+                            <button class="add-to-cart-btn" onclick="openModal('Pack Aventure Vert et Noir','Montre noire, parfum boisé et lunettes de soleil vertes.',339,'src/assets/product9.jpg')">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+    <!-- End Products Section -->
+     <!-- Contact Section Sans Formulaire -->
+<section id="contact" class="contact-section">
+  <div class="container text-center">
+    <h2>Contactez-nous</h2>
+    <p>Pour toute question ou commande, contactez-nous directement via WhatsApp, email ou téléphone.</p>
+
+    <div class="contact-buttons mt-4 d-flex justify-content-center flex-wrap gap-3">
+      <a href="https://wa.me/212619646265" target="_blank" class="btn btn-contact">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <a href="mailto:contact@noortomark.ma" class="btn btn-contact">
+        <i class="fas fa-envelope"></i> Email
+      </a>
+      <a href="tel:+212620653469" class="btn btn-contact">
+        <i class="fas fa-phone"></i> Téléphone
+      </a>
+    </div>
+
+    <div class="contact-info mt-4">
+      <p><i class="fas fa-map-marker-alt"></i> Bouskoura,Casablanca, Maroc</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="footer" style="background-color: #111; color: #f5d020; text-align: center; padding: 1rem 0;">
+        <div class="container">
+            <p>&copy; 2025 Noortomark. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Modal + Cart Sidebar code remains the same -->
+    <script src="main.js"></script>
+</body>
+</html>
